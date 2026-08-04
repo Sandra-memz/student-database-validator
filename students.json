@@ -1,0 +1,47 @@
+[
+    {
+        "student_id": "S1001",
+        "name": "Sandra",
+        "age": 19,
+        "gender": "Female",
+        "course": "Computer Science",
+        "year": 3,
+        "email": "sandra@example.com"
+    },
+    {
+        "student_id": "S1002",
+        "name": "Lucky",
+        "age": 19,
+        "gender": "Male",
+        "course": "Information Technology",
+        "year": 2,
+        "email": "lucky@example.com"
+    },
+    {
+        "student_id": "S1003",
+        "name": "Amani",
+        "age": 22,
+        "gender": "Female",
+        "course": "Software Engineering",
+        "year": 4,
+        "email": "amani@example.com"
+    },
+    {
+        "student_id": "S1004",
+        "name": "Kevin",
+        "age": 23,
+        "gender": "Male",
+        "course": "Computer Science",
+        "year": 1,
+        "email": "kevin@example.com"
+    },
+    {
+        "student_id": "s1005",
+        "name": "sanndy",
+        "age": 23,
+        "gender": "female",
+        "course": "cmp",
+        "year": 3,
+        "email": "sandy@gmail"
+    }
+]
